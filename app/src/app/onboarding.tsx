@@ -7,6 +7,7 @@ import {
   type NativeSyntheticEvent,
   Pressable,
   ScrollView,
+  type ScrollViewInstance,
   StyleSheet,
   Text,
   View,
@@ -111,7 +112,7 @@ const SLIDES: Slide[] = [
 
 export default function OnboardingScreen() {
   const { completeOnboarding } = useOnboarding();
-  const scrollRef = useRef<ScrollView>(null);
+  const scrollRef = useRef<ScrollViewInstance>(null);
   const [containerWidth, setContainerWidth] = useState(0);
   const [index, setIndex] = useState(0);
   const [reminderBusy, setReminderBusy] = useState(false);
